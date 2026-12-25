@@ -1,0 +1,71 @@
+[
+  {
+    "_id": "unzsn6qt0",
+    "createdAt": "2026-07-15T06:24:35.105Z",
+    "updatedAt": "2026-07-15T06:24:35.108Z",
+    "name": "Basic Plan",
+    "price": 29.99,
+    "duration": 1,
+    "features": [
+      "Full access to cardio & weight room",
+      "Standard locker room access",
+      "1 free physical evaluation"
+    ]
+  },
+  {
+    "_id": "7fa6vgjku",
+    "createdAt": "2026-07-15T06:24:35.108Z",
+    "updatedAt": "2026-07-15T06:24:35.108Z",
+    "name": "Premium Elite Plan",
+    "price": 79.99,
+    "duration": 3,
+    "features": [
+      "All cardio & weight room access",
+      "Unlimited group fitness classes",
+      "3 personal training sessions",
+      "Luxury towel service"
+    ]
+  },
+  {
+    "_id": "x760t8jws",
+    "createdAt": "2026-07-15T06:24:35.108Z",
+    "updatedAt": "2026-07-15T06:24:35.108Z",
+    "name": "VIP Unlimited Year",
+    "price": 249.99,
+    "duration": 12,
+    "features": [
+      "24/7 keycard gym access",
+      "Unlimited personal trainer booking",
+      "Access to sauna & steam room",
+      "Monthly body composition scans",
+      "15% discount at juice bar"
+    ]
+  },
+  {
+    "_id": "b8fes8ucj",
+    "createdAt": "2026-07-21T15:16:21.349Z",
+    "updatedAt": "2026-07-21T15:16:21.349Z",
+    "name": "cardio",
+    "price": 20,
+    "duration": 1,
+    "features": []
+  },
+  {
+    "_id": "ln35nfyow",
+    "createdAt": "2026-07-21T15:33:36.483Z",
+    "updatedAt": "2026-07-21T15:33:36.484Z",
+    "name": "jimicsiga calosha",
+    "price": 10,
+    "duration": 1,
+    "features": []
+  },
+  {
+    "_id": "0t2b2l0qi",
+    "createdAt": "2026-07-21T16:22:16.363Z",
+    "updatedAt": "2026-07-21T16:22:16.363Z",
+    "name": "jimisiga lugaha",
+    "price": 10,
+    "duration": 1,
+    "features": []
+  }
+]

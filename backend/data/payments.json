@@ -1,0 +1,35 @@
+[
+  {
+    "_id": "aspeiiu9r",
+    "createdAt": "2026-07-21T15:42:54.829Z",
+    "updatedAt": "2026-07-21T15:42:54.829Z",
+    "member": "d10a2faze",
+    "amount": 10,
+    "paymentMethod": "Credit Card",
+    "status": "completed",
+    "plan": "ln35nfyow",
+    "paymentDate": "2026-07-21T15:42:54.829Z"
+  },
+  {
+    "_id": "gazsmor7w",
+    "createdAt": "2026-07-21T16:28:57.427Z",
+    "updatedAt": "2026-07-21T16:28:57.428Z",
+    "member": "j1d9j1g4a",
+    "amount": 20,
+    "paymentMethod": "Credit Card",
+    "status": "completed",
+    "plan": "b8fes8ucj",
+    "paymentDate": "2026-07-21T16:28:57.427Z"
+  },
+  {
+    "_id": "1fgq4tezj",
+    "createdAt": "2026-07-21T16:28:58.223Z",
+    "updatedAt": "2026-07-21T16:28:58.223Z",
+    "member": "j1d9j1g4a",
+    "amount": 20,
+    "paymentMethod": "Credit Card",
+    "status": "completed",
+    "plan": "b8fes8ucj",
+    "paymentDate": "2026-07-21T16:28:58.223Z"
+  }
+]

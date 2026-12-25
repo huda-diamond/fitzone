@@ -1,0 +1,110 @@
+[
+  {
+    "_id": "uray6h08d",
+    "createdAt": "2026-07-15T06:24:35.266Z",
+    "updatedAt": "2026-07-15T06:24:35.266Z",
+    "name": "Muna Admin",
+    "email": "admin@fitzone.com",
+    "password": "$2a$10$d5l1Ro.sUKBWXm6paR8n..itDBv02KPGOSA0kzk7d1TD.iopi.yiW",
+    "role": "admin"
+  },
+  {
+    "_id": "btj9w6y4w",
+    "createdAt": "2026-07-15T06:24:35.267Z",
+    "updatedAt": "2026-07-15T06:24:35.267Z",
+    "name": "John Doe",
+    "email": "john@fitzone.com",
+    "password": "$2a$10$d5l1Ro.sUKBWXm6paR8n..Xh9JisHTrGqwyU/MgJnNS0e8zZl13cm",
+    "role": "trainer"
+  },
+  {
+    "_id": "qihahravp",
+    "createdAt": "2026-07-15T06:24:35.267Z",
+    "updatedAt": "2026-07-15T06:24:35.267Z",
+    "name": "Jane Smith",
+    "email": "jane@fitzone.com",
+    "password": "$2a$10$d5l1Ro.sUKBWXm6paR8n..Xh9JisHTrGqwyU/MgJnNS0e8zZl13cm",
+    "role": "trainer"
+  },
+  {
+    "_id": "rvy8eibtx",
+    "createdAt": "2026-07-15T06:24:35.267Z",
+    "updatedAt": "2026-07-15T06:24:35.267Z",
+    "name": "Alice Cooper",
+    "email": "alice@fitzone.com",
+    "password": "$2a$10$d5l1Ro.sUKBWXm6paR8n..odJGpevJQxCNVbYka/ZNdWhqT4QZZeS",
+    "role": "member"
+  },
+  {
+    "_id": "7nh2n06h0",
+    "createdAt": "2026-07-15T08:14:23.468Z",
+    "updatedAt": "2026-07-15T08:14:23.468Z",
+    "name": "huda",
+    "email": "hudacali1861@gmail.com",
+    "password": "$2a$10$3k5RRq/CgicV6JbfE4m6Kuqa24UIjscIKFP0l4cfWa7Ay6zMrklfG",
+    "role": "member"
+  },
+  {
+    "_id": "18cym5wo2",
+    "createdAt": "2026-07-18T06:48:29.404Z",
+    "updatedAt": "2026-07-18T06:48:29.404Z",
+    "name": "huda",
+    "email": "huda@gmail.com",
+    "password": "$2a$10$gz5W3Tu5xf.VOTgmUrC.o.KDodAOAitJHC5zyN6zM1Vt1oc3EzRoq",
+    "role": "trainer"
+  },
+  {
+    "_id": "hdeny7ioe",
+    "createdAt": "2026-07-21T14:56:39.877Z",
+    "updatedAt": "2026-07-21T14:56:39.877Z",
+    "name": "happy",
+    "email": "happy@gmail.com",
+    "password": "$2a$10$nk0QXyuJuPVzQmmcXTShze0IB0xjYghefssALH2CuyNGcuizP7OQ2",
+    "role": "trainer"
+  },
+  {
+    "_id": "7ti6sah23",
+    "createdAt": "2026-07-21T14:58:45.893Z",
+    "updatedAt": "2026-07-21T14:58:45.893Z",
+    "name": "huda",
+    "email": "hudacali186@gmail.com",
+    "password": "$2a$10$xE/LLK5josV7bCmw1x75O.7KNWqiLesJuh.5YXlP8PkCS2cDkRct6",
+    "role": "member"
+  },
+  {
+    "_id": "1guty1gyg",
+    "createdAt": "2026-07-21T15:38:25.837Z",
+    "updatedAt": "2026-07-21T15:38:25.837Z",
+    "name": "xilwa ",
+    "email": "xilwa111x@gmail.com",
+    "password": "$2a$10$WbJ9pd7lk0Ib.Zmn8fH.rupQaWrcmsaTfz0r6dx5gR0/CWDL.tg.q",
+    "role": "trainer"
+  },
+  {
+    "_id": "d10a2faze",
+    "createdAt": "2026-07-21T15:41:17.258Z",
+    "updatedAt": "2026-07-21T15:41:17.258Z",
+    "name": "casha",
+    "email": "casha222@gmail.com",
+    "password": "$2a$10$Cgt7fKtg4UmnUNgM70HBV.hYDeUmZ5nTRWXEnX0CjBjwE2nRSkZSm",
+    "role": "member"
+  },
+  {
+    "_id": "bm689zbg3",
+    "createdAt": "2026-07-21T16:24:49.163Z",
+    "updatedAt": "2026-07-21T16:24:49.163Z",
+    "name": "abdale",
+    "email": "abdale@gmail.com",
+    "password": "$2a$10$uyJsmcvzLm0vkzcSX3D3yOUNozxCZeSoLeZFNPHvCjcQHuGQ/Wb66",
+    "role": "trainer"
+  },
+  {
+    "_id": "j1d9j1g4a",
+    "createdAt": "2026-07-21T16:26:54.120Z",
+    "updatedAt": "2026-07-21T16:26:54.120Z",
+    "name": "muna",
+    "email": "muna@gmail.com",
+    "password": "$2a$10$v1o34fbiM6gs0gJpTBHyD.heHaBKe30rmEGkzkb6RNLK6QQTZREnK",
+    "role": "member"
+  }
+]

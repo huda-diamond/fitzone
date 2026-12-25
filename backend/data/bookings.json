@@ -1,0 +1,24 @@
+[
+  {
+    "_id": "yzw96x486",
+    "createdAt": "2026-07-21T15:27:15.945Z",
+    "updatedAt": "2026-07-21T15:29:11.015Z",
+    "member": "rvy8eibtx",
+    "trainer": "btj9w6y4w",
+    "date": "2026-07-15",
+    "timeSlot": "08:00 AM - 09:00 AM",
+    "notes": "focus legs",
+    "status": "confirmed"
+  },
+  {
+    "_id": "fr7npvdi8",
+    "createdAt": "2026-07-21T16:29:44.957Z",
+    "updatedAt": "2026-07-21T16:31:08.184Z",
+    "member": "j1d9j1g4a",
+    "trainer": "bm689zbg3",
+    "date": "2026-07-22",
+    "timeSlot": "10:00 AM - 11:00 AM",
+    "notes": "",
+    "status": "confirmed"
+  }
+]

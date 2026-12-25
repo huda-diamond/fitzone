@@ -1,0 +1,103 @@
+[
+  {
+    "_id": "eyzhtvgnd",
+    "createdAt": "2026-07-15T06:24:35.267Z",
+    "updatedAt": "2026-07-15T06:24:35.267Z",
+    "user": "btj9w6y4w",
+    "specialization": "Strength & Conditioning",
+    "bio": "Certified strength coach with 6+ years of experience helping clients build muscle and burn fat.",
+    "experience": 6,
+    "rating": 4.9,
+    "availability": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+    ],
+    "image": "https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "_id": "0s14c7gnh",
+    "createdAt": "2026-07-15T06:24:35.267Z",
+    "updatedAt": "2026-07-15T06:24:35.267Z",
+    "user": "qihahravp",
+    "specialization": "Yoga & Pilates",
+    "bio": "Vinyasa yoga trainer dedicated to improving flexibility, core stability, and mental mindfulness.",
+    "experience": 4,
+    "rating": 4.8,
+    "availability": [
+      "Tuesday",
+      "Thursday",
+      "Saturday"
+    ],
+    "image": "https://images.unsplash.com/photo-1548690312-e3b507d8c110?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "_id": "cvrevtczd",
+    "createdAt": "2026-07-18T06:48:29.404Z",
+    "updatedAt": "2026-07-18T14:58:25.707Z",
+    "user": "18cym5wo2",
+    "specialization": "Strength & Conditioning",
+    "experience": 5,
+    "bio": "Certified fitness trainer with 5+ years of experience helping clients build strength, lose weight, and achieve their fitness goals.",
+    "rating": 4.8,
+    "availability": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+    ],
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "_id": "szv9hdng1",
+    "createdAt": "2026-07-21T14:56:39.878Z",
+    "updatedAt": "2026-07-21T14:57:51.029Z",
+    "user": "hdeny7ioe",
+    "specialization": "Bodybuilding & Hypertrophy",
+    "experience": 5,
+    "bio": "happy nice girl",
+    "rating": 4.8,
+    "availability": [
+      "Monday",
+      "Wednesday",
+      "Friday",
+      "Tuesday",
+      "Thursday",
+      "Saturday",
+      "Sunday"
+    ],
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "_id": "ta0f4qm8s",
+    "createdAt": "2026-07-21T15:38:25.839Z",
+    "updatedAt": "2026-07-21T15:40:03.392Z",
+    "user": "1guty1gyg",
+    "specialization": "Yoga & Flexibility",
+    "experience": 5,
+    "bio": "macalin fiican ban ahay",
+    "rating": 4.8,
+    "availability": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+    ],
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "_id": "d75gjufgk",
+    "createdAt": "2026-07-21T16:24:49.164Z",
+    "updatedAt": "2026-07-21T16:25:55.052Z",
+    "user": "bm689zbg3",
+    "specialization": "Cardio & Weight Loss",
+    "experience": 6,
+    "bio": "good ",
+    "rating": 4.8,
+    "availability": [
+      "Wednesday",
+      "Friday",
+      "Tuesday",
+      "Saturday"
+    ],
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80&w=400"
+  }
+]
